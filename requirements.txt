@@ -1,0 +1,8 @@
+# 본 실험을 실행한 환경 (Windows 11, CPU i7-11700, GPU 미사용)
+# Python 3.15.2
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.15.0+cpu
+# pandas는 필요 없다(원본 pickle은 safe_load.py가 pandas 없이 읽는다). 분석 환경에는 3.1.0이 설치돼 있었다.
